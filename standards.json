@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "source": "https://www.ev-range.org",
+  "updated_at": "2026-12-13",
+  "normalization_anchor": "WLTP",
+  "units": {
+    "km_per_mile": 1.60934,
+    "miles_per_km": 0.621371192237334
+  },
+  "standards": {
+    "WLTP": {
+      "name": "Worldwide Harmonized Light Vehicles Test Procedure",
+      "primary_markets": ["Europe", "UK", "Australia", "Global"],
+      "to_wltp_factor": 1.0,
+      "cycle_duration_seconds": 1800,
+      "cycle_distance_km": 23.25,
+      "avg_speed_kmh": 46.5,
+      "max_speed_kmh": 131.3,
+      "notes": "Baseline global standard used as the normalization pivot."
+    },
+    "EPA": {
+      "name": "U.S. Environmental Protection Agency",
+      "primary_markets": ["United States", "Canada"],
+      "to_wltp_factor": 1.168,
+      "cycle_duration_seconds": null,
+      "cycle_distance_km": null,
+      "avg_speed_kmh": null,
+      "max_speed_kmh": null,
+      "notes": "Multi-cycle (city/highway + ~0.7x derating or 5-cycle US06/SC03/cold-weather); most conservative of the four standards."
+    },
+    "CLTC": {
+      "name": "China Light-Duty Vehicle Test Cycle",
+      "primary_markets": ["Mainland China"],
+      "to_wltp_factor": 0.82,
+      "cycle_duration_seconds": 1800,
+      "cycle_distance_km": 14.48,
+      "avg_speed_kmh": 29.0,
+      "max_speed_kmh": 114.0,
+      "notes": "Urban-biased cycle with ~22% idle time and frequent low-speed phases that favor EV regenerative braking."
+    },
+    "NEDC": {
+      "name": "New European Driving Cycle",
+      "primary_markets": ["Legacy EU", "Thailand", "Indonesia", "Malaysia"],
+      "to_wltp_factor": 0.85,
+      "cycle_duration_seconds": 1180,
+      "cycle_distance_km": 11.03,
+      "avg_speed_kmh": 34.0,
+      "max_speed_kmh": 120.0,
+      "notes": "Legacy European lab cycle replaced by WLTP in the EU, still quoted in Southeast Asia and pre-2019 EV brochures."
+    }
+  },
+  "pairs": {
+    "cltc-to-wltp": { "from": "CLTC", "to": "WLTP", "factor": 0.82, "delta_percent": -18.0 },
+    "cltc-to-epa":  { "from": "CLTC", "to": "EPA",  "factor": 0.702055, "delta_percent": -29.8 },
+    "cltc-to-nedc": { "from": "CLTC", "to": "NEDC", "factor": 0.964706, "delta_percent": -3.5 },
+    "wltp-to-cltc": { "from": "WLTP", "to": "CLTC", "factor": 1.219512, "delta_percent": 22.0 },
+    "wltp-to-epa":  { "from": "WLTP", "to": "EPA",  "factor": 0.856164, "delta_percent": -14.4 },
+    "wltp-to-nedc": { "from": "WLTP", "to": "NEDC", "factor": 1.176471, "delta_percent": 17.6 },
+    "epa-to-cltc":  { "from": "EPA",  "to": "CLTC", "factor": 1.42439,  "delta_percent": 42.4 },
+    "epa-to-wltp":  { "from": "EPA",  "to": "WLTP", "factor": 1.168,    "delta_percent": 16.8 },
+    "epa-to-nedc":  { "from": "EPA",  "to": "NEDC", "factor": 1.374118, "delta_percent": 37.4 },
+    "nedc-to-cltc": { "from": "NEDC", "to": "CLTC", "factor": 1.036585, "delta_percent": 3.7 },
+    "nedc-to-wltp": { "from": "NEDC", "to": "WLTP", "factor": 0.85,     "delta_percent": -15.0 },
+    "nedc-to-epa":  { "from": "NEDC", "to": "EPA",  "factor": 0.72774,  "delta_percent": -27.2 }
+  }
+}

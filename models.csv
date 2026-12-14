@@ -1,0 +1,27 @@
+brand,model,trim,year,battery_kwh,official_cltc_km,official_wltp_km,official_epa_km,official_epa_mi,official_nedc_km,notes
+Tesla,Model 3,RWD Highland (18 in),2024,60.0,606,554,438,272,,EU WLTP 513 km on 19 in wheels / 554 km on 18 in aero
+Tesla,Model 3,Long Range AWD Highland (18 in),2024,78.1,713,678,549,341,,EU WLTP 629 km on 19 in wheels
+Tesla,Model Y,RWD (LFP),2024,60.0,554,455,418,260,,Dual-market LFP pack
+Tesla,Model Y,Long Range AWD,2024,78.1,688,533,499,310,,19 in wheels baseline
+BYD,Seal,Extended Range RWD,2024,82.5,700,570,,,650,NEDC figure from Thailand/SEA homologation
+BYD,Seal,Performance AWD,2024,82.5,650,520,,,580,NEDC figure from Thailand/SEA homologation
+BYD,Atto 3 / Yuan Plus,Extended Range,2024,60.5,510,420,,,480,Widely dual-homologated across CN/EU/SEA
+BYD,Dolphin,Extended Range (60.5 kWh),2024,60.5,,427,,,490,EU WLTP & SEA NEDC specs
+BYD,Han EV,AWD Flagship,2024,85.4,610,521,,,,Dual-motor EU & China homologation
+Xiaomi,SU7,Standard RWD,2024,73.6,700,,,,,China-only official CLTC rating
+Xiaomi,SU7,Pro RWD,2024,94.3,830,,,,,China-only official CLTC rating
+Xiaomi,SU7,Max AWD,2024,101.0,800,,,,,China-only official CLTC rating
+Zeekr,001,Long Range RWD (100 kWh),2024,100.0,741,620,,,,CN WE 100 kWh vs EU Long Range RWD
+Zeekr,X,Long Range RWD,2024,66.0,560,445,,,,SEA/EU WLTP vs CN CLTC
+NIO,ET5,Standard Range (75 kWh),2024,75.0,560,456,,,,Battery-swap pack rated in CN and EU
+NIO,ET5,Long Range (100 kWh),2024,100.0,710,590,,,,Battery-swap pack rated in CN and EU
+XPeng,G6,Long Range RWD,2024,87.5,755,570,,,,800V platform CN CLTC vs EU WLTP
+MG,MG4 EV,Long Range (64 kWh),2024,64.0,520,450,,,520,Sold as MG Mulan in China
+Volvo,EX30,Single Motor Extended Range,2024,69.0,590,476,443,275,,Certified across CN/EU/US
+Polestar,Polestar 2,Long Range Single Motor,2024,82.0,,655,515,320,,MY24 RWD refresh
+Hyundai,IONIQ 5,Long Range RWD (77.4 kWh),2024,77.4,,507,488,303,,E-GMP 800V platform
+Hyundai,IONIQ 6,Long Range RWD (18 in),2024,77.4,,614,581,361,,Low-drag 0.21 Cd sedan
+Kia,EV6,Long Range RWD (77.4 kWh),2024,77.4,,528,499,310,,E-GMP 800V platform
+BMW,i4,eDrive40 (18 in),2024,83.9,,590,484,301,,Gross 83.9 kWh / 81.5 kWh usable
+Volkswagen,ID.4,Pro RWD (77 kWh usable),2024,82.0,,550,468,291,,77 kWh usable / 82 kWh gross
+Lucid,Air,Pure RWD,2024,88.0,,747,674,419,,High-efficiency 900V architecture
